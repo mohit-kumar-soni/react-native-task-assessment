@@ -1,50 +1,90 @@
-# Welcome to your Expo app 👋
+Author
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Mohit Kumar Soni
 
-## Get started
+Android & React Native Developer
 
-1. Install dependencies
+React Native Post Search App
 
-   ```bash
-   npm install
-   ```
+A simple React Native application that fetches posts from an API, allows real-time searching by title, and saves the user's search history using AsyncStorage.
 
-2. Start the app
+🚀 Features
 
-   ```bash
-   npx expo start
-   ```
+Fetch posts from API
 
-In the output, you'll find options to open the app in a
+Display posts using FlatList
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Real-time search by title
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Save search text using AsyncStorage
 
-## Get a fresh project
+Auto-restore search on app restart
 
-When you're ready, run:
+Error handling for network issues
 
-```bash
-npm run reset-project
-```
+Empty state message
 
+Reusable PostCard component
+
+Clean folder structure
+
+🛠 Tech Stack
+
+React Native (Expo SDK 54)
+
+TypeScript
+
+AsyncStorage
+
+Fetch API
+
+⚙️ Installation
+
+Clone the repo:
+
+git clone <your-github-repo-link>
+
+Go to project folder:
+
+cd myPostApp
+
+Install dependencies:
+
+npm install
+
+Run the app:
+
+npx expo start
+
+📱 How It Works
+
+App fetches posts from API
+
+User types in search box
+
+Posts filter instantly
+
+Search text is saved
+
+On restart, search auto-fills
+
+❗ Error Handling
+
+If internet is off:
+
+Unable to fetch posts. Check your network connection.
+
+If no results:
+
+No posts found.
+
+📌 React Native Version
+
+React Native 0.74.x (via Expo SDK 54)
+
+📚 Libraries Used
+
+@react-native-async-storage/async-storage
+
+expo
 This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
